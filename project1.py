@@ -10,7 +10,7 @@ def get_valid_mark(subject):
         except ValueError:
             print("Invalid input! Please enter a valid number.")
 
-# 1. Accept the student's name
+# 1. Accept the student's name 
 student_name = input("Enter student's name: ")
 
 # 2. Accept marks for all five subjects
@@ -26,7 +26,7 @@ total = mathematics + english + kiswahili + science + social_studies
 # Calculate the average marks
 average = total / 5
 
-# 5. Determine the student's grade
+# 5. Determine the student's grade///switch case
 if average >= 80:
     grade = "A"
 elif average >= 70:
