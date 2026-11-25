@@ -20,10 +20,10 @@ kiswahili = get_valid_mark("Kiswahili")
 science = get_valid_mark("Science")
 social_studies = get_valid_mark("Social Studies")
 
-# 3. Calculate the total marks
+# Calculate the total marks
 total = mathematics + english + kiswahili + science + social_studies
 
-# 4. Calculate the average marks
+# Calculate the average marks
 average = total / 5
 
 # 5. Determine the student's grade
