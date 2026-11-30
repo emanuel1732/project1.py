@@ -54,4 +54,3 @@ print(f"Total Marks    : {total} / 500")
 print(f"Average Marks  : {average:}")
 print(f"Grade          : {grade}")
 print("==================================")
-

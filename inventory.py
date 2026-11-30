@@ -36,5 +36,3 @@ print(d)
 input["Enter the product sold:  "]
 del d[input("Enter the product sold: ")]
 print(d) 
-
-

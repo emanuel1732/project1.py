@@ -6,9 +6,6 @@ def display_menu():
     print("View their account details")
 print(display_menu())
 
-account ={
-
-}
 #creating an account
 name = input("Enter your name: ")
 initial_balance = input("Enter initial balance(1000 or above): ")
