@@ -13,24 +13,28 @@ print(display_menu())
 inventory = {
     input("Enter  products: ")
     }
+d = inventory
 #Add a new product
-inventory = {
+d = {
     input("Enter a new product: ")
 }
 #Display all products
-print (inventory)
+print (d)
 #search a product
-
+d[input("Enter name of product you looking for: ")]
+print(d)
 #update a product
-inventory[input("Enter the old product: ")] = input("Enter the new product: ")
-
+d[input("Enter the old product: ")] = input("Enter the new product: ")
+print(d)
 #deleting a product
-del inventory["Enter a product to be removed: "]
-
+del d["Enter a product to be removed: "]
+print(d)
 #Add a stock
-
+d[input("Enter the new stock : ")]
+print(d)
 #sell product
+input["Enter the product sold:  "]
+del d[input("Enter the product sold: ")]
+print(d) 
 
-#calculate inventory value
 
-#
