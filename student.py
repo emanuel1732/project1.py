@@ -1,6 +1,5 @@
 students_records = {
     input("Enter student name: "): input("Enter student admission number:")
-
 }
 # Register a new student
 students_records[input("Enter new student's name: ")]  = input("Enter new student's admission number:")
