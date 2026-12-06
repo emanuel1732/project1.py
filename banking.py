@@ -1,34 +1,39 @@
 def display_menu():
-    print("Create an account with an initial balance of Ksh 1,000")
-    print("Check their account balance ")
-    print("Deposit money")
-    print("Withdraw money")
-    print("View their account details")
+    print("____________________Available options______________________")
+    print("1. Create an account with an initial balance of Ksh 1,000")
+    print("2. Check  account balance ")
+    print("3. Deposit money")
+    print("4. Withdraw money")
+    print("5. View their account details")
+    print("___________________________________________________________")
 print(display_menu())
 
-#creating an account
-name = input("Enter your name: ")
-initial_balance = input("Enter initial balance(1000 or above): ")
-deposit = input("Enter amount to be deposited: ")
-withdrawal = input("Enter amount to be withdrawn: ")
+first_name = input("Enter your first name: ")
+last_name = input("Enter your last name: ")
+balance = input("Enter initial balance(1000 or exceeding):  ")
 
-def check_balance():
-    print(f"{name}, your account balance is kshs.{initial_balance}")
+def  check_balance():
+    return balance
 check_balance()
 
-def deposits():
-    deposit = input("Enter amount to be deposited: ")
-    #current_balance = deposit + initial_balance
-    print(f"{name}, you balance is now kshs.{deposit}")
-deposits()
+def add_money_to_account():
+    global balance
+    deposit = input("Enter amount you intent to deposit: ")
+    balance = deposit + balance
+    return balance
+add_money_to_account()
+print(f"{first_name} {last_name} your balance now is {balance}")
 
-def withdraw():
-    withdrawal = input("Enter amount to be withdrawn: ")
-    balance = initial_balance - withdrawal
-    print(f"{name}, you balance is now{balance}")
-withdraw()
+def deduct_money_from_account():
+    withdraw = input("Enter amount you intent to withdraw(no negative withdrawal or cannot withdrawals): ")
+    global balance
+    balance =  withdraw
+    return balance
+
+deduct_money_from_account()
+print(f"{first_name} {last_name} your balance is now {balance}")
 
 def account_info():
-    balance = initial_balance + deposit - withdrawal
-    print(f"{name} your account balance is ksh.{balance}")
+    global first_name, last_name,balance
+    print(f"Hello {first_name} {last_name} you current account balance is {balance}")
 account_info()
