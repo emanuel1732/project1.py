@@ -1,39 +1,69 @@
-def display_menu():
-    print("____________________Available options______________________")
-    print("1. Create an account with an initial balance of Ksh 1,000")
-    print("2. Check  account balance ")
-    print("3. Deposit money")
-    print("4. Withdraw money")
-    print("5. View their account details")
-    print("___________________________________________________________")
-print(display_menu())
 
-first_name = input("Enter your first name: ")
-last_name = input("Enter your last name: ")
-balance = input("Enter initial balance(1000 or exceeding):  ")
+print("Welcome to Simple Banking")
+print("1.Create Account")
+print("2.Check Balance")
+print("3.Deposit")
+print("4.Withdraw")
+print("5.Account Information")
+print("6.Exit")
 
-def  check_balance():
-    return balance
-check_balance()
+name = None
+balance = 1000
 
-def add_money_to_account():
+def create_account():
+    global name
+    global  balance
+    name = input("Enter your name: ")
+    print(f"{name}, your account has been created successfully. Balance: {balance}")
+    return name, balance
+
+def deposit():
     global balance
-    deposit = input("Enter amount you intent to deposit: ")
-    balance = deposit + balance
-    return balance
-add_money_to_account()
-print(f"{first_name} {last_name} your balance now is {balance}")
+    amount = float(input("Enter the amount to deposit: "))
+    balance += amount
+    print(f"Deposit successful. New balance: {balance}") 
+    return balance   
 
-def deduct_money_from_account():
-    withdraw = input("Enter amount you intent to withdraw(no negative withdrawal or cannot withdrawals): ")
+def withdraw():
     global balance
-    balance =  withdraw
+    amount = float(input("Enter the amount to withdraw: "))
+    if amount <= balance:
+        balance -= amount
+        print(f"Withdrawal successful. New balance: {balance}")
+    else:
+        print("Insufficient funds.")
     return balance
 
-deduct_money_from_account()
-print(f"{first_name} {last_name} your balance is now {balance}")
+def account_information():
+    print("---- Account Information ----")
+    print(f"Name: {name}")
+    print(f"Balance: {balance}")
 
-def account_info():
-    global first_name, last_name,balance
-    print(f"Hello {first_name} {last_name} you current account balance is {balance}")
-account_info()
+def check_balance():
+    global balance
+    print(f"Your current balance is: {balance}")
+
+def exit():
+    print("Thank you for using Simple Banking. Goodbye!")
+    
+def option():
+    while True:
+        option = input("Select an option from 1 to 6: ")
+        if option == '1':
+            create_account()
+        elif option == '2':
+            check_balance()
+        elif option == '3':
+            deposit()
+        elif option == '4':
+            withdraw()
+        elif option == '5':
+            account_information()
+        elif option == '6':
+            exit()
+            break
+            
+        else:
+            print("Invalid choice. Please try again.")
+print(option())
+
